@@ -1,41 +1,54 @@
-# Secure Work Pass - Admin Panel
+# .
 
-Admin panel for Secure Work Pass system.
+This template should help get you started developing with Vue 3 in Vite.
 
-## Tech Stack
+## Recommended IDE Setup
 
-- React + TypeScript
-- Vite
-- Material-UI (MUI)
-- React Router
-- Axios
+[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
 
-## Getting Started
+## Recommended Browser Setup
 
-```bash
-# Install dependencies
+- Chromium-based browsers (Chrome, Edge, Brave, etc.):
+  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
+  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
+- Firefox:
+  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
+  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+
+## Type Support for `.vue` Imports in TS
+
+TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
+
+## Customize configuration
+
+See [Vite Configuration Reference](https://vite.dev/config/).
+
+## Project Setup
+
+```sh
 npm install
+```
 
-# Run development server
+### Compile and Hot-Reload for Development
+
+```sh
 npm run dev
+```
 
-# Build for production
+### Type-Check, Compile and Minify for Production
+
+```sh
 npm run build
 ```
 
-## Features
+### Run Unit Tests with [Vitest](https://vitest.dev/)
 
-- Company management
-- Office management
-- Employee management
-- NFC tag management
-- Punch event monitoring
-- Reports and analytics
+```sh
+npm run test:unit
+```
 
-## API Integration
+### Lint with [ESLint](https://eslint.org/)
 
-Backend API: `http://localhost:8080/api`
-
-## Development
-
-This is the admin panel for managing the Secure Work Pass system.
+```sh
+npm run lint
+```
