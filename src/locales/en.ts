@@ -25,5 +25,10 @@ export default {
     logout: 'Logout',
     email: 'Email',
     password: 'Password',
+    loginButton: 'Sign In',
+    loginTitle: 'Sign In',
+    loginError: 'Invalid email or password',
+    required: 'Required field',
+    invalidEmail: 'Invalid email format',
   },
 }

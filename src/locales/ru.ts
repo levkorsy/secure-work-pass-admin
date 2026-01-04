@@ -25,5 +25,10 @@ export default {
     logout: 'Выход',
     email: 'Email',
     password: 'Пароль',
+    loginButton: 'Войти',
+    loginTitle: 'Вход в систему',
+    loginError: 'Неверный email или пароль',
+    required: 'Обязательное поле',
+    invalidEmail: 'Неверный формат email',
   },
 }
