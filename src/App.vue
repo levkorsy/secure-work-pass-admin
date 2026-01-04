@@ -1,11 +1,11 @@
-<script setup lang="ts"></script>
+<script setup lang="ts">
+import BaseLayout from './components/base/BaseLayout.vue'
+</script>
 
 <template>
-  <v-app>
-    <v-main>
-      <router-view />
-    </v-main>
-  </v-app>
+  <BaseLayout>
+    <router-view />
+  </BaseLayout>
 </template>
 
 <style scoped></style>
